@@ -1,35 +1,94 @@
 {
-  "name": "rico-bot",
-  "version": "1.0.1",
-  "description": "RICO Bot — A fast and powerful WhatsApp bot packed with downloaders, AI tools, media editing, and a flexible plugin system. Built for performance and easy customization.",
-  "license": "ISC",
-  "author": "",
+  "name": "rico-meow-lite",
+  "version": "0.1.0",
+  "description": "RICO Lite: a lightweight WhatsApp bot framework based on Baileys, adapted from meowsab.",
+  "license": "MIT",
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "baileys",
+    "whatsapp-bot",
+    "rico",
+    "rico-lite"
+  ],
+  "author": "RICO (based on meowsab by VA, https://github.com/deveni0)",
   "type": "module",
-  "main": "index.js",
+  "main": "dist/index.mjs",
+  "types": "./dist/index.d.ts",
   "engines": {
-    "node": "22.x"
+    "node": ">=22"
   },
   "scripts": {
-    "start": "node index.js"
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "watch": "tsc --watch",
+    "fmt-fix": "biome check --write --unsafe src/**/*.ts"
+  },
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./safe": "./exports/safe.js"
   },
   "dependencies": {
-    "@distube/ytdl-core": "^4.16.12",
-    "@napi-rs/canvas": "^1.0.11",
-    "archiver": "^7.0.1",
-    "baileys": "npm:@whiskeysockets/baileys@latest",
-    "better-sqlite3": "^11.10.0",
-    "canvas": "^3.2.3",
-    "cheerio": "^1.2.0",
-    "ffmpeg": "^0.0.4",
-    "rico-lite": "github:khaldq286-cell/rico-lite",
-    "qs": "^6.16.1",
-    "repossess": "latest",
-    "sharp": "^0.35.5",
-    "undici": "^8.12.2",
-    "wa-sticker-formatter": "^4.4.4",
-    "ws": "^8.22.0"
+    "async-mutex": "^0.5.0",
+    "file-type": "^22.0.2",
+    "filter-console": "^1.0.0",
+    "import-without-cache": "^0.4.1",
+    "lru-cache": "^11.0.0",
+    "pino": "^10.3.1",
+    "pkg-dir": "^8.0.0",
+    "qrcode-terminal": "^0.12.0",
+    "zod": "^4.4.3"
   },
-  "overrides": {
-    "better-sqlite3": "^11.10.0"
+  "peerDependencies": {
+    "@distube/ytdl-core": ">=5.0.0",
+    "@hono/node-server": ">=2.0.0",
+    "better-sqlite3": ">=12.0.0",
+    "chokidar": ">=5.0.0",
+    "enquirer": ">=2.4.1",
+    "hono": ">=4.13.5",
+    "ioredis": ">=5.0.0",
+    "sharp": ">=0.35.3"
+  },
+  "peerDependenciesMeta": {
+    "@distube/ytdl-core": {
+      "optional": true
+    },
+    "@hono/node-server": {
+      "optional": true
+    },
+    "better-sqlite3": {
+      "optional": true
+    },
+    "chokidar": {
+      "optional": true
+    },
+    "enquirer": {
+      "optional": true
+    },
+    "hono": {
+      "optional": true
+    },
+    "ioredis": {
+      "optional": true
+    },
+    "sharp": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.9",
+    "@types/node": "^25.9.1",
+    "@types/qrcode-terminal": "^0.12.2",
+    "tsup": "^8.5.1",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3"
   }
 }

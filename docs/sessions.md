@@ -16,7 +16,7 @@ new Client({ session_storage: { type: "json", path: "./auth" } });
 new Client({ session_storage: { type: "redis", path: "bot1" } });
 ```
 
-The client config schema carries `type` and `path` only. For redis, `path` becomes the keyspace prefix (`bot1` gives `bot1:session:<id>`), and the adapter connects to `redis://localhost:6379`. The adapter itself also accepts `url`, `client` and `prefix`; to use those, call `useRedisAuthState` from `meowsab` directly rather than going through `session_storage`.
+The client config schema carries `type` and `path` only. For redis, `path` becomes the keyspace prefix (`bot1` gives `bot1:session:<id>`), and the adapter connects to `redis://localhost:6379`. The adapter itself also accepts `url`, `client` and `prefix`; to use those, call `useRedisAuthState` from `rico-meow-lite` directly rather than going through `session_storage`.
 
 ## sqlite
 
@@ -34,7 +34,7 @@ Needs an explicit `prefix`. Sessions in one Redis database share one keyspace, s
 
 The adapter walks the keyspace with `SCAN MATCH <prefix>* COUNT 500` rather than `KEYS`, deletes in batches of 500, and only closes a connection it opened itself, so a client you pass in stays usable for every bot sharing it.
 
-The adapter functions are not exported from the package entry. `useRedisAuthState` takes `{ url, client, prefix }`, which is how you would point at another host or hand in a shared `ioredis` connection, but today that means importing `src/session` from the source tree rather than from `meowsab`. Through the client config you get `type`, `path` and nothing else.
+The adapter functions are not exported from the package entry. `useRedisAuthState` takes `{ url, client, prefix }`, which is how you would point at another host or hand in a shared `ioredis` connection, but today that means importing `src/session` from the source tree rather than from `rico-meow-lite`. Through the client config you get `type`, `path` and nothing else.
 
 ## Dependencies
 

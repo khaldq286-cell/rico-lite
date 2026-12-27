@@ -6,7 +6,7 @@ The errors that actually come up, and what to do about each.
 
 **`EAI_AGAIN` in the log, then a reconnect loop.** The resolver is failing. The DNS fallback covers the socket; if you still see it, check that `dns.fallback` is on and that the box can reach the provider IPs. A 408 close is often the same failure one layer up.
 
-**`ERR_MODULE_NOT_FOUND` for `meowsab`.** The import resolved to a file that is not there. Run `npm run build` in the framework repo first, since `dist/` is not tracked, and check that your project resolves the package entry the build writes.
+**`ERR_MODULE_NOT_FOUND` for `rico-meow-lite`.** The import resolved to a file that is not there. Run `npm run build` in the framework repo first, since `dist/` is not tracked, and check that your project resolves the package entry the build writes.
 
 **The build fails with `Could not resolve "./src/session/index.ts" (originally "#session")`.** `src/session` is missing from your working tree, usually because the branch you are on predates it, or because a `.gitignore` pattern is hiding it. Check with `git ls-files src/session`.
 

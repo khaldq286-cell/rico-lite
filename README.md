@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://i.pinimg.com/736x/39/e8/b0/39e8b01f0a545e3753d8ba19c65745dd.jpg" alt="meowsab">
+  <img src="https://i.pinimg.com/736x/39/e8/b0/39e8b01f0a545e3753d8ba19c65745dd.jpg" alt="RICO Lite">
 </p>
 
-<h1 align="center">meowsab</h1>
+<h1 align="center">RICO Lite</h1>
 
 <p align="center"><b>A TypeScript WhatsApp framework on Baileys 7. One socket, a plugin engine, a fleet of sub-bots and an HTTP API, in one process.</b></p>
 
@@ -104,7 +104,7 @@ The two repositories below are the working reference. Read them before the docs:
 The shape of a client, in full:
 
 ```ts
-import { Client } from "meowsab";
+import { Client } from "rico-meow-lite";
 import * as baileys from "baileys";
 
 const client = new Client({

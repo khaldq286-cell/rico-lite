@@ -3,7 +3,14 @@
   "version": "0.1.0",
   "description": "RICO Lite: a lightweight WhatsApp bot framework based on Baileys, adapted from meowsab.",
   "license": "MIT",
-  "keywords": ["whatsapp", "bot", "baileys", "whatsapp-bot", "rico", "rico-lite"],
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "baileys",
+    "whatsapp-bot",
+    "rico",
+    "rico-lite"
+  ],
   "author": "RICO (based on meowsab by VA, https://github.com/deveni0)",
   "type": "module",
   "main": "dist/index.mjs",
@@ -51,16 +58,33 @@
     "sharp": ">=0.35.3"
   },
   "peerDependenciesMeta": {
-    "@distube/ytdl-core": { "optional": true },
-    "@hono/node-server": { "optional": true },
-    "better-sqlite3": { "optional": true },
-    "chokidar": { "optional": true },
-    "enquirer": { "optional": true },
-    "hono": { "optional": true },
-    "ioredis": { "optional": true },
-    "sharp": { "optional": true }
+    "@distube/ytdl-core": {
+      "optional": true
+    },
+    "@hono/node-server": {
+      "optional": true
+    },
+    "better-sqlite3": {
+      "optional": true
+    },
+    "chokidar": {
+      "optional": true
+    },
+    "enquirer": {
+      "optional": true
+    },
+    "hono": {
+      "optional": true
+    },
+    "ioredis": {
+      "optional": true
+    },
+    "sharp": {
+      "optional": true
+    }
   },
   "devDependencies": {
+    "@biomejs/biome": "^2.5.9",
     "@types/node": "^25.9.1",
     "@types/qrcode-terminal": "^0.12.2",
     "tsup": "^8.5.1",

@@ -63,7 +63,7 @@ curl http://localhost:3000/hive/api/user
 ```
 
 ```json
-{ "success": true, "name": "meowsab", "id": "20123456789:12@s.whatsapp.net" }
+{ "success": true, "name": "RICO", "id": "20123456789:12@s.whatsapp.net" }
 ```
 
 | method | path | returns |

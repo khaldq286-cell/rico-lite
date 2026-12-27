@@ -21,7 +21,7 @@
     "canvas": "^3.2.3",
     "cheerio": "^1.2.0",
     "ffmpeg": "^0.0.4",
-    "meowsab": "github:khaldq286-cell/rico-lite",
+    "rico-lite": "github:khaldq286-cell/rico-lite",
     "qs": "^6.16.1",
     "repossess": "latest",
     "sharp": "^0.35.5",

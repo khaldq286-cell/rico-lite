@@ -15,14 +15,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/deveni0/Pomni-AI?style=flat&color=25D366&label=Pomni-AI" alt="Pomni-AI stars">
-  <img src="https://img.shields.io/github/stars/deveni0/Reze-Ai?style=flat&color=25D366&label=Reze-Ai" alt="Reze-Ai stars">
-  <img src="https://img.shields.io/github/stars/deveni0/Simple-Bot?style=flat&color=25D366&label=Simple-Bot" alt="Simple-Bot stars">
+  <img src="https://img.shields.io/github/stars/khaldq286-cell/RICO-BOT.ai?style=flat&color=25D366&label=RICO-BOT" alt="RICO-BOT stars">
 </p>
 
 <p align="center">
-  <a href="https://github.com/deveni0/Simple-Bot"><img src="https://img.shields.io/badge/Example%20Bot-Simple--Bot-25D366?style=for-the-badge&logo=github&logoColor=white" alt="Example Bot"></a>
-  <a href="https://github.com/deveni0/Reze-Ai"><img src="https://img.shields.io/badge/Full%20Bot-Reze--Ai-25D366?style=for-the-badge&logo=github&logoColor=white" alt="Full Bot"></a>
+  <a href="https://github.com/khaldq286-cell/RICO-BOT.ai"><img src="https://img.shields.io/badge/Main%20Link-RICO--BOT-25D366?style=for-the-badge&logo=github&logoColor=white" alt="RICO Bot"></a>
   <a href="https://whatsapp.com/channel/0029Vb9Zc2JHltYAB5phWT46"><img src="https://img.shields.io/badge/Channel-Join-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Channel"></a>
   <a href="docs/documentation.md"><img src="https://img.shields.io/badge/Docs-README-6C757D?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Docs"></a>
 </p>
@@ -98,8 +95,7 @@ The two repositories below are the working reference. Read them before the docs:
 
 | | what it is | stars |
 |---|---|---|
-| [Simple-Bot](https://github.com/deveni0/Simple-Bot) | one `index.js`, a commands folder and a system folder. The minimal example. | <img src="https://img.shields.io/github/stars/deveni0/Simple-Bot?style=flat&color=25D366&label=%20" alt="Simple-Bot stars"> |
-| [Reze-Ai](https://github.com/deveni0/Reze-Ai) | the full one: AI, buttons, group management, reaction commands, sub-bots. | <img src="https://img.shields.io/github/stars/deveni0/Reze-Ai?style=flat&color=25D366&label=%20" alt="Reze-Ai stars"> |
+| [RICO-BOT](https://github.com/khaldq286-cell/RICO-BOT.ai) | the RICO bot built on this library | <img src="https://img.shields.io/github/stars/khaldq286-cell/RICO-BOT.ai?style=flat&color=25D366&label=%20" alt="RICO-BOT stars"> |
 
 The shape of a client, in full:
 
@@ -134,9 +130,7 @@ export default ping;
 
 | project | what it is | stars |
 |---|---|---|
-| [Pomni-AI](https://github.com/deveni0/Pomni-AI) | a lightweight, fast WhatsApp bot on this framework | <img src="https://img.shields.io/github/stars/deveni0/Pomni-AI?style=flat&color=25D366&label=%20" alt="Pomni-AI stars"> |
-| [Reze-Ai](https://github.com/deveni0/Reze-Ai) | AI, buttons, group management and reaction commands | <img src="https://img.shields.io/github/stars/deveni0/Reze-Ai?style=flat&color=25D366&label=%20" alt="Reze-Ai stars"> |
-| [Simple-Bot](https://github.com/deveni0/Simple-Bot) | the smallest working bot: one entry file, a commands folder | <img src="https://img.shields.io/github/stars/deveni0/Simple-Bot?style=flat&color=25D366&label=%20" alt="Simple-Bot stars"> |
+| [RICO-BOT](https://github.com/khaldq286-cell/RICO-BOT.ai) | the RICO bot built on this library | <img src="https://img.shields.io/github/stars/khaldq286-cell/RICO-BOT.ai?style=flat&color=25D366&label=%20" alt="RICO-BOT stars"> |
 
 ---
 
